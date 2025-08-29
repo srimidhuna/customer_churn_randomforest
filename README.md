@@ -1,3 +1,5 @@
+APP LINK: https://customerchurnrandomforest-inenuyonyynu9lmcfqjybw.streamlit.app/
+
 Telecom Customer Churn Prediction
 📌 Project Overview
 
